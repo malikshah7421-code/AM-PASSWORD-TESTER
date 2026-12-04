@@ -1,0 +1,6 @@
+{
+  "name": "AM Password Tester",
+  "description": "Smart Wi-Fi discovery and user-authorized connection testing utility by AM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

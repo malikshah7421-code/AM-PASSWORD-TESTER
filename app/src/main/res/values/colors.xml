@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="am_obsidian">#040811</color>
+    <color name="am_navy_deep">#0A1324</color>
+    <color name="am_electric_blue">#2979FF</color>
+    <color name="am_cyan_telemetry">#00E5FF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

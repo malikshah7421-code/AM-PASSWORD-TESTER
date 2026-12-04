@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">AM Password Tester</string>
+    <string name="brand_header_title">AM PASSWORD TESTER</string>
+    <string name="brand_header_subtitle">Smart Wi-Fi Discovery &amp; Connection Testing</string>
+    <string name="brand_developer">AM</string>
+
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_testing">Test Lab</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="wifi_disabled_message">Please enable Wi-Fi to discover nearby networks.</string>
+    <string name="action_enable_wifi">Enable Wi-Fi</string>
+    <string name="action_scan_networks">Scan Networks</string>
+    <string name="action_refresh">Refresh</string>
+
+    <string name="selected_network_title">SELECTED NETWORK</string>
+    <string name="action_start_test">START TEST</string>
+    <string name="action_retry_current">RETRY CURRENT PASSWORD</string>
+    <string name="action_try_next">TRY NEXT PASSWORD</string>
+    <string name="action_cancel_test">CANCEL TEST</string>
+
+    <string name="status_connection_successful">CONNECTION SUCCESSFUL</string>
+    <string name="status_connection_failed">CONNECTION FAILED</string>
+    <string name="status_all_tests_completed">ALL TESTS COMPLETED</string>
+    <string name="status_all_tests_completed_desc">No successful connection was established using the selected password entries.</string>
+
+    <string name="history_clear">Clear History</string>
+    <string name="about_title">About AM Password Tester</string>
+</resources>
